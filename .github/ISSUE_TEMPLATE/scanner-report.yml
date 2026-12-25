@@ -1,0 +1,33 @@
+name: Scanner report
+description: Share how your scanner did, whether it worked or not
+title: "Scanner: "
+body:
+  - type: markdown
+    attributes:
+      value: This project is not maintained, so you will most likely not get an answer. Writing here can still help others.
+  - type: input
+    id: scanner
+    attributes:
+      label: Scanner make and model
+      placeholder: Canon CanoScan LiDE 25
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Computer and system version
+      placeholder: MacBook Air, macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Did it work?
+      options: ["Yes", "Partly", "No"]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Copy in what the window said. This page is public, so please do not add private photos.

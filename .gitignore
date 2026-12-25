@@ -1,0 +1,26 @@
+# never commit anybody's photos
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.part
+# except the drawn pictures in the guide
+!docs/pictures/*
+Finished Photos/
+Full scans/
+Photos to check.txt
+
+.venv/
+__pycache__/
+rescue/upright
+.DS_Store
+
+# your own sounds stay yours
+my sounds/*
+!my sounds/README.txt
+rescue/readtext
+.thumbs/
+
+# made by install.sh --app
+Old Scanner Rescue.command

@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A photo was cut badly, a scan failed, or a command broke
+body:
+  - type: markdown
+    attributes:
+      value: This project is not maintained, so you will most likely not get an answer. Writing here can still help others.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: This page is public, so please do not add private photos.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What did the window say?
+      render: text
+  - type: input
+    id: setup
+    attributes:
+      label: Scanner, computer and system version
